@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio- Genesys Upskill</title>
+    <style>
+        body {
+            margin: 1rem;
+        }
+        footer {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin: 1.5rem 0;
+        }
+        h1 {
+            display: flex;
+            justify-content: center;
+            font-size: 50px;
+        }
+      h3 {
+        display: flex;
+        justify-content: center;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      }
+      iframe {
+        width: 700;
+        height: 800;
+        border: none;
+        border-radius: 10px;
+        margin: 1rem 0;
+      }
+      
+    </style>
+</head>
+<body>
+        <section>
+            <header>
+                <h1>My Portfolio</h1>
+                </header>
+     </section>
+            
+        <div>
+            <h2>My name is Precious Inya a Front End Developer based in Enugu State, Nigeria.</h2>
+         </div>
+
+        <main>
+            <section>
+                <h2>Personal Information</h2>
+
+                <div>
+                    <h3 class="about">About Me</h3>
+
+                    <article>
+                      <p>I'm Precious Inya, a passionate web developer driven by the joy of crafting beautiful and functional websites that inspire and connect..</p>
+                    </article>
+
+                    <article>
+                        <h3>My Hobbies</h3>
+                        <p>I enjoy variety of activities that helps me maintain balance between technical skills and creative expression.</p>
+
+                        <ol>
+                            <li>Coding</li>
+                            <li>Hiking</li>
+                            <li>Reading</li>
+                            <li>Cooking</li>
+                        </ol>
+                    </article>
+
+                  <article>
+                    <h3>My Favorite Music</h3>
+
+                    <p>I enjoy variety of genres, but my favorite is "Wrong Places". Sang by     <cite>Joshua-Baraka.</cite></p>
+
+                    <audio controls style="border: 2px solid;">
+                        <source src="Music/Joshua-Baraka-Wrong-Places-(TrendyBeatz.com).mp3">
+                    </audio>
+                  </article>
+
+                  <article>
+                    <h3>My Journey in Web Development</h3>
+
+                    <p>I chose to enter the web development field because I firmly believe the web is the most powerful platform for <br>connecting <mark>people</mark> and <mark>ideas</mark>. The opportunity to create interactive experiences that can engage millions energizes me every day..</p>
+                  </article>
+                </div>
+
+                <figure>
+                    <img src="Images/My Picture.jpeg" alt="My Picture" width="700" height="800" style="border-radius: 10px;">
+                </figure>
+
+                <details>
+                    <summary>
+                        My Learning Time Line</summary>
+
+                        <p>I started learning Web Development in Upskill Cohort 1, starting from week 5. I was so interested in learning it deeper which made me start reaching for it online and YouTube became my best friend. Due to the love I have for Web Development and being so curious about how it works, I went further to register for Upskill Cohort 2. I'm also learning from another platform - <mark>CISCO NETWORKING ACADEMY</mark>.</p>
+                <p>I know that one day I will proudly build my own website and become a professional web developer.
+                </details>
+
+                <aside>
+                    <h3>My Learning Timeline</h3>
+
+                    <p>I'm Currently mastering on HTML, CSS, and Javascript fundamentals. My goal is to build responsive website that work well on all devices.</p>
+                </aside>
+
+                
+                <div>
+                  <h3>Map of Enugu</h3> 
+
+                  <p>Here is a map of Enugu City, Nigeria.</p> 
+
+                  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2029609.6700099814!2d6.062563328695581!3d6.511382451366429!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x105b662586cf0979%3A0x27595621a4034717!2sEnugu!5e0!3m2!1sen!2sng!4v1759467255822!5m2!1sen!2sng" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" ></iframe>
+                </div>
+
+                <div>
+                    <h3>My Work in Action</h3>
+                    <p>Here's a short video demonstrating one of my recent projects:</p>
+
+                    <video controls height="800" width="700" style="border-radius: 10px;">
+                        <source src="Videos/My short video.mp4">
+                    </video>
+                </div>
+            </section>
+
+            <section>
+                <h2>Contact Me</h2>
+                <form>
+                    <div>
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <br>
+
+                    <div>
+                        <label for="phone">Phone Number:</label>
+
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                    <br>
+                    <div>
+                        <label for="gender">Gender:</label>
+
+                        <input type="radio" id="male" name="male" value="male">
+
+                        <label for="male">Male</label>
+
+                        <input type="radio" id="female" name="female">
+
+                    <label for="female">Female</label>
+                    </div>
+                      <br>
+                       <div><input type="radio" id="other" name="gender" value="other">
+                       
+                       <label for="other">Other</label>
+                    </div>
+                      <br>
+                    <div>
+                        <label for="country">Country</label>
+
+                        <select name="country" id="country" required>
+                            <option value="usa">United States</option>
+                            <option value="canada">Canada</option>
+                            <option value="nigeria">Nigeria</option>
+                            <option value="uk">United Kingdom</option>
+                            <option value="germany">Germany</option>
+                        </select>
+                    </div>
+                      <br>
+                    <div>
+                        <label for="note">Notes</label>
+                        <textarea name="note" id="note" rows="5" placeholder="Please share any additional details, feedback, or questions..."></textarea>
+                    </div>
+                    <br>
+
+                    <button type="submit">Send message</button>
+                </form>
+            </section>
+        </main>
+
+        <footer>
+            <p>&COPY;Precious Inya 2025</p>
+        </footer>
+
+</body>
+</html>
